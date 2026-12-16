@@ -1,0 +1,323 @@
+export type Branch = { name: string; region: string; address: string; lat: number; lng: number; x: number; y: number; phone: string; presale: boolean };
+
+export const branches: Branch[] = [
+ {
+  "name": "Batubulan",
+  "region": "Bali",
+  "address": "Jl. Raya Batubulan No. 18, Batubulan, Kec. Sukawati, Kabupaten Gianyar",
+  "lat": -8.6075251,
+  "lng": 115.2513134,
+  "x": 1025.13,
+  "y": 285.75,
+  "phone": "6281246208165",
+  "presale": false
+ },
+ {
+  "name": "BSD",
+  "region": "Jawa Barat & Banten",
+  "address": "Intermark BSD",
+  "lat": -6.30936,
+  "lng": 106.68925,
+  "x": 168.93,
+  "y": 55.94,
+  "phone": "6282122067611",
+  "presale": false
+ },
+ {
+  "name": "Canggu",
+  "region": "Bali",
+  "address": "Jl. Tanah Barak No. 19, Canggu, Kec. Kuta Utara, Kabupaten Badung",
+  "lat": -8.649292,
+  "lng": 115.1331171,
+  "x": 1013.31,
+  "y": 289.93,
+  "phone": "6283619077317",
+  "presale": false
+ },
+ {
+  "name": "Cirebon",
+  "region": "Jawa Barat & Banten",
+  "address": "Jl. Rajawali Raya Blok B, Kel. Kecapi, Kec. Harjamukti, Kota Cirebon. Jawa Barat",
+  "lat": -6.7407072,
+  "lng": 108.5632021,
+  "x": 356.32,
+  "y": 99.07,
+  "phone": "6281130955557",
+  "presale": false
+ },
+ {
+  "name": "Dinoyo",
+  "region": "Jawa Timur",
+  "address": "Jl MT Haryono 146, Dinoyo, Malang",
+  "lat": -7.940853,
+  "lng": 112.607918,
+  "x": 760.79,
+  "y": 219.09,
+  "phone": "6281130990990",
+  "presale": false
+ },
+ {
+  "name": "Epicentrum Lombok",
+  "region": "Lombok",
+  "address": "Jl. Sriwijaya No.333, Punia, Kec. Mataram, Kota Mataram, Nusa Tenggara Bar. 83127",
+  "lat": -8.59466177,
+  "lng": 116.1051777,
+  "x": 1110.52,
+  "y": 284.47,
+  "phone": "6281130990992",
+  "presale": false
+ },
+ {
+  "name": "Gatsu Barat",
+  "region": "Bali",
+  "address": "Jl. Kebo Iwa Selatan No. 2001X, Padangsambian Kaja, Kecamatan Denpasar Barat, Bali 80117",
+  "lat": -8.6434876,
+  "lng": 115.1830682,
+  "x": 1018.31,
+  "y": 289.35,
+  "phone": "6285774737622",
+  "presale": false
+ },
+ {
+  "name": "Indramayu",
+  "region": "Jawa Barat & Banten",
+  "address": "M87M+258, Jl. Olahraga, Karanganyar, Kec. Indramayu, Kabupaten Indramayu, Jawa Barat 45213",
+  "lat": -6.3374506,
+  "lng": 108.332925,
+  "x": 333.29,
+  "y": 58.75,
+  "phone": "6281138210305",
+  "presale": false
+ },
+ {
+  "name": "Jember",
+  "region": "Jawa Timur",
+  "address": "Jl. Gajah Mada No 369, Kaliwates Kidul, Kaliwates, Kec. Kaliwates, Kab. Jember, Jawa Timur 68131",
+  "lat": -8.1760372,
+  "lng": 113.6814667,
+  "x": 868.15,
+  "y": 242.6,
+  "phone": "6281138318242",
+  "presale": true
+ },
+ {
+  "name": "Jimbaran",
+  "region": "Bali",
+  "address": "Jl. Bypass Ngurah Rai, Jimbaran, Kec. Kuta Selatan, Kabupaten Badung",
+  "lat": -8.7836375,
+  "lng": 115.1845354,
+  "x": 1018.45,
+  "y": 303.36,
+  "phone": "6281936384234",
+  "presale": false
+ },
+ {
+  "name": "Jogja",
+  "region": "Yogyakarta",
+  "address": "Jl. Jambon, Kragilan, Sinduadi, Kec. Mlati, Kabupaten Sleman, Daerah Istimewa Yogyakarta 55284",
+  "lat": -7.76678704,
+  "lng": 110.35437735,
+  "x": 535.44,
+  "y": 201.68,
+  "phone": "628112644954",
+  "presale": false
+ },
+ {
+  "name": "Madiun",
+  "region": "Jawa Timur",
+  "address": "Hotel Aston, Jalan Mayor Jenderal Sungkono, Nambangan Kidul, Kota Madiun, Jawa Timur, 63129, Indonesia",
+  "lat": -7.639598,
+  "lng": 111.514083,
+  "x": 651.41,
+  "y": 188.96,
+  "phone": "6281130835758",
+  "presale": false
+ },
+ {
+  "name": "Marlboro",
+  "region": "Bali",
+  "address": "Jl. Mahendradatta Selatan No. 199, Padangsambian, Kec. Denpasar Barat, Kota Denpasar",
+  "lat": -8.6820353,
+  "lng": 115.1861633,
+  "x": 1018.62,
+  "y": 293.2,
+  "phone": "6281138200040",
+  "presale": false
+ },
+ {
+  "name": "Pandaan",
+  "region": "Jawa Timur",
+  "address": "Jalan Sedap Malam, Pandaan, Pasuruan, Jawa Timur, 67161, Indonesia",
+  "lat": -7.6633201,
+  "lng": 112.6889321,
+  "x": 768.89,
+  "y": 191.33,
+  "phone": "",
+  "presale": true
+ },
+ {
+  "name": "Pasuruan",
+  "region": "Jawa Timur",
+  "address": "Jl. Gajah Mada No.20, Kebonsari, Kec. Panggungrejo, Kota Pasuruan, Jawa Timur 67115",
+  "lat": -7.6462416,
+  "lng": 112.8994974,
+  "x": 789.95,
+  "y": 189.62,
+  "phone": "6281130990991",
+  "presale": false
+ },
+ {
+  "name": "Premiere Uluwatu",
+  "region": "Bali",
+  "address": "Jl. Raya Uluwatu No.49, Ungasan, Kec. Kuta Sel., Kabupaten Badung, Bali 80361",
+  "lat": -8.834461,
+  "lng": 115.124588,
+  "x": 1012.46,
+  "y": 308.45,
+  "phone": "628113809010",
+  "presale": false
+ },
+ {
+  "name": "Renon",
+  "region": "Bali",
+  "address": "kantor pos denpasar regional",
+  "lat": -8.667407,
+  "lng": 115.2279625,
+  "x": 1022.8,
+  "y": 291.74,
+  "phone": "6281138210304",
+  "presale": true
+ },
+ {
+  "name": "Sanur",
+  "region": "Bali",
+  "address": "Jl. Bypass Ngurah Rai No. 7, Sanur Kauh, Denpasar Selatan, Kota Denpasar",
+  "lat": -8.704637,
+  "lng": 115.2494376,
+  "x": 1024.94,
+  "y": 295.46,
+  "phone": "6281239991312",
+  "presale": false
+ },
+ {
+  "name": "Satria",
+  "region": "Bali",
+  "address": "Jl. Veteran No. 70F, Dangin Puri Kaja, Kecamatan Denpasar Utara, Kota Denpasar",
+  "lat": -8.649925,
+  "lng": 115.2153323,
+  "x": 1021.53,
+  "y": 289.99,
+  "phone": "6281139812340",
+  "presale": false
+ },
+ {
+  "name": "Sawojajar",
+  "region": "Jawa Timur",
+  "address": "Jl danau toba H (ex giant/Ace), Sawojajar, kec. kedungkandang, kota Malang, Jawa Timur 65139",
+  "lat": -7.9810727,
+  "lng": 112.6545997,
+  "x": 765.46,
+  "y": 223.11,
+  "phone": "6281130878989",
+  "presale": false
+ },
+ {
+  "name": "Sesetan",
+  "region": "Bali",
+  "address": "Jl. Raya Sesetan No.122, Sesetan, Denpasar Selatan, Kota Denpasar, Bali 80255",
+  "lat": -8.691873,
+  "lng": 115.21702112,
+  "x": 1021.7,
+  "y": 294.19,
+  "phone": "628984000437",
+  "presale": false
+ },
+ {
+  "name": "Sidoarjo",
+  "region": "Jawa Timur",
+  "address": "Jalan Jaksa Agung Suprapto, Sidoarjo",
+  "lat": -7.448509,
+  "lng": 112.720142,
+  "x": 772.01,
+  "y": 169.85,
+  "phone": "62816883786",
+  "presale": true
+ },
+ {
+  "name": "Singaraja",
+  "region": "Bali",
+  "address": "Jl. Ngurah Rai No.50, Banjar Jawa, Kec. Buleleng, Kabupaten Buleleng, Bali 81113",
+  "lat": -8.115765,
+  "lng": 115.0918572,
+  "x": 1009.19,
+  "y": 236.58,
+  "phone": "628984000436",
+  "presale": false
+ },
+ {
+  "name": "Singosari",
+  "region": "Jawa Timur",
+  "address": "Jl raya singosari, Rt 13 Rw 07, Karangjati, Ardimulyo, kec. Singosari, kab. Malang, Jawa Timur 65153",
+  "lat": -7.8766019,
+  "lng": 112.677259,
+  "x": 767.73,
+  "y": 212.66,
+  "phone": "6281249595944",
+  "presale": false
+ },
+ {
+  "name": "Summarecon Bandung",
+  "region": "Jawa Barat & Banten",
+  "address": "Jl. Magna Timur, Magna Commercial blok/No. ME 003 Rancabolang, Gedebage, Bandung City, West Java 40295",
+  "lat": -6.9571613,
+  "lng": 107.6887865,
+  "x": 268.88,
+  "y": 120.72,
+  "phone": "6281510955557",
+  "presale": true
+ },
+ {
+  "name": "Ubud",
+  "region": "Bali",
+  "address": "Jl. Raya MAS No. 60, MAS, Kecamatan Ubud, Kabupaten Gianyar",
+  "lat": -8.55427,
+  "lng": 115.27229,
+  "x": 1027.23,
+  "y": 280.43,
+  "phone": "6282146284354",
+  "presale": false
+ },
+ {
+  "name": "Uluwatu",
+  "region": "Bali",
+  "address": "Jl. Raya Uluwatu, Ungasan, Kec. Kuta Selatan, Kabupaten Badung",
+  "lat": -8.81573758,
+  "lng": 115.15515794,
+  "x": 1015.52,
+  "y": 306.57,
+  "phone": "6281139900020",
+  "presale": false
+ },
+ {
+  "name": "Wirobrajan",
+  "region": "Yogyakarta",
+  "address": "Jl. wates KM 4, Onggoboyan, Kel Ngestiharjo, kec. Kasihan, kab. Bantul. Yogyakarta",
+  "lat": -7.8001076,
+  "lng": 110.3309183,
+  "x": 533.09,
+  "y": 205.01,
+  "phone": "628112644541",
+  "presale": true
+ },
+ {
+  "name": "Rockgym Jrxnra",
+  "region": "Bali",
+  "address": "Jl. Bakung Sari No.81, Kuta, Central Kuta, Bali, 80361",
+  "lat": -8.72490399,
+  "lng": 115.17219922,
+  "x": 1017.22,
+  "y": 297.49,
+  "phone": "628130933399",
+  "presale": false
+ }
+];
